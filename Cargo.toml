@@ -1,0 +1,12 @@
+[workspace]
+resolver = "2"
+members = []
+
+[package]
+name = "toolbox-workspace"
+version = "0.0.0"
+edition.workspace = true
+publish = false
+
+[workspace.package]
+edition = "2021"
