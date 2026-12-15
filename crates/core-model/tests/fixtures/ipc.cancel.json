@@ -1,0 +1,11 @@
+{
+  "command": "cancel_request",
+  "requestId": "long-1",
+  "batch": {
+    "requests": [
+      { "id": "long-1", "toolId": "snowshot", "args": { "mode": "ocr" }, "timeoutMs": 60000 },
+      { "id": "quick-1", "toolId": "example-cli", "args": null }
+    ]
+  }
+}
+

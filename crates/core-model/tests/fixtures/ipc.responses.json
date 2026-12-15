@@ -1,0 +1,20 @@
+{
+  "ok": {
+    "id": "r1",
+    "toolId": "snowshot",
+    "status": "ok",
+    "output": { "text": "hello" }
+  },
+  "error": {
+    "id": "r2",
+    "toolId": "filee",
+    "status": "error",
+    "error": { "code": "UNKNOWN_TOOL", "message": "unknown tool `filee`" }
+  },
+  "batch": {
+    "results": [
+      { "id": "a", "toolId": "t1", "status": "ok" },
+      { "id": "b", "toolId": "t2", "status": "error", "error": { "code": "TIMEOUT", "message": "too slow" } }
+    ]
+  }
+}

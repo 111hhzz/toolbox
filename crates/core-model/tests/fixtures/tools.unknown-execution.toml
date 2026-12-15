@@ -1,0 +1,8 @@
+# Invalid: `execution = "docker"` is not one of native/cli/wasm/system-process.
+
+[[tools]]
+id = "bogus"
+name = "Bogus"
+trigger = "bogus"
+execution = "docker"
+

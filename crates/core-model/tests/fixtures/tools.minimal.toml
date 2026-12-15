@@ -1,0 +1,9 @@
+# Minimal valid manifest: required fields only.
+# `description` and `capabilities` are optional and default to empty.
+
+[[tools]]
+id = "bare"
+name = "Bare"
+trigger = "bare"
+execution = "native"
+

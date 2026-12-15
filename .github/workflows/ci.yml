@@ -5,6 +5,7 @@ on:
   pull_request:
 
 jobs:
+  # Pure logic: platform-independent Rust crates + frontend build.
   linux:
     runs-on: ubuntu-latest
     steps:
@@ -22,6 +23,7 @@ jobs:
       - run: npm run build
         working-directory: web
 
+  # Native Windows: MSVC build + Windows integration tests.
   windows:
     runs-on: windows-latest
     steps:
@@ -33,4 +35,23 @@ jobs:
       - run: cargo build --workspace --target x86_64-pc-windows-msvc
       - run: cargo test --workspace --target x86_64-pc-windows-msvc
       - run: cargo clippy --workspace --all-targets --target x86_64-pc-windows-msvc -- -D warnings
-      # TODO: add Windows integration tests when the Tauri shell lands.
+
+  # Windows integration tests: real Win32/WebView2/Job Object behaviour.
+  # TODO(isolation): decide how Windows-only crates are isolated from the Linux
+  # job. Do NOT design it here — pick exactly one of the following later:
+  #   (a) `[target.'cfg(windows)'.dependencies]` + `#[cfg(windows)]` modules,
+  #   (b) workspace `exclude` / a dedicated `windows/` workspace,
+  #   (c) cargo `--exclude <crate>` on the Linux job,
+  #   (d) Cargo feature flags (e.g. `--features windows`) on the Windows job.
+  # Until that decision is made, this job only runs the crates that already
+  # exist and are known to compile on MSVC.
+  windows-integration:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      - run: cargo test -p core-model -p core-runtime --target x86_64-pc-windows-msvc
+      # TODO(Hy4/H02-H05): add the Tauri shell, hotkey, WebView2 channel and
+      # Job Object zero-residue integration tests here once those crates land.

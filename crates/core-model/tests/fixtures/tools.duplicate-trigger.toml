@@ -1,0 +1,14 @@
+# Invalid: two tools share the trigger `same` (distinct ids).
+
+[[tools]]
+id = "a"
+name = "A"
+trigger = "same"
+execution = "native"
+
+[[tools]]
+id = "b"
+name = "B"
+trigger = "same"
+execution = "cli"
+

@@ -1,0 +1,6 @@
+# Invalid: the tool has no `id`.
+
+[[tools]]
+name = "No Id"
+trigger = "no-id"
+execution = "cli"

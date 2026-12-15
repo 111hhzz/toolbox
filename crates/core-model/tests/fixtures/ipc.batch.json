@@ -1,0 +1,9 @@
+{
+  "requests": [
+    { "id": "r1", "toolId": "snowshot", "args": { "region": [0, 0, 640, 480] } },
+    { "id": "r2", "toolId": "filee", "args": { "from": "a.png", "to": "b.jpg" }, "timeoutMs": 15000 },
+    { "id": "r3", "toolId": "example-cli", "args": null },
+    { "id": "r4", "toolId": "example-wasm" }
+  ]
+}
+

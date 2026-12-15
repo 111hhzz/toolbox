@@ -1,0 +1,14 @@
+# Invalid: the second tool is missing `execution`.
+
+[[tools]]
+id = "ok"
+name = "OK"
+trigger = "ok"
+execution = "native"
+
+[[tools]]
+id = "no-execution"
+name = "No Execution"
+trigger = "no-execution"
+
+

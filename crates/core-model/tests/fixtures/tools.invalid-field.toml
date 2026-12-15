@@ -1,0 +1,8 @@
+# Invalid: `id` contains a space and `!`, `trigger` contains whitespace.
+
+[[tools]]
+id = "bad id!"
+name = "Bad Id"
+trigger = "bad trigger"
+execution = "native"
+

@@ -1,0 +1,14 @@
+# Invalid: two tools share the id `dup`.
+
+[[tools]]
+id = "dup"
+name = "First"
+trigger = "first"
+execution = "native"
+
+[[tools]]
+id = "dup"
+name = "Second"
+trigger = "second"
+execution = "cli"
+

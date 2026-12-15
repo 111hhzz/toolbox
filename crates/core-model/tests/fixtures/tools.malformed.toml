@@ -1,0 +1,5 @@
+# Invalid TOML: unterminated table header.
+
+[[tools
+id = "broken"
+

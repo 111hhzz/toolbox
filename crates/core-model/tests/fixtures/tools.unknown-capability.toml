@@ -1,0 +1,9 @@
+# Invalid: `root-access` is not a known capability.
+
+[[tools]]
+id = "a"
+name = "A"
+trigger = "a"
+execution = "native"
+capabilities = ["root-access"]
+
