@@ -1,0 +1,8 @@
+[package]
+name = "core-runtime"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+core-model = { path = "../core-model" }

@@ -1,0 +1,34 @@
+# Toolbox 工具清单示例（唯一事实源）
+# 每个 [[tools]] 条目解析为 ToolManifest。
+
+[[tools]]
+id = "snowshot"
+name = "Snow Shot"
+description = "框选截图与 OCR"
+trigger = "shot"
+execution = "native"
+capabilities = ["screen-capture", "clipboard-write", "file-write"]
+
+[[tools]]
+id = "filee"
+name = "Filee"
+description = "文件格式转换"
+trigger = "convert"
+execution = "system-process"
+capabilities = ["file-read", "file-write", "process-exec"]
+
+[[tools]]
+id = "example-cli"
+name = "Example CLI"
+description = "示例外部 CLI 工具"
+trigger = "example-cli"
+execution = "cli"
+capabilities = ["process-exec"]
+
+[[tools]]
+id = "example-wasm"
+name = "Example WASM"
+description = "示例 WASM 沙箱插件"
+trigger = "example-wasm"
+execution = "wasm"
+capabilities = ["clipboard-read"]
